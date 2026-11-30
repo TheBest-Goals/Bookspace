@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:alpine
+    container_name: bookspace-postgres
+    environment:
+      POSTGRES_DB: bookspace
+      POSTGRES_USER: bookspace_user
+      POSTGRES_PASSWORD: bookspace_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+volumes:
+  postgres_data:
