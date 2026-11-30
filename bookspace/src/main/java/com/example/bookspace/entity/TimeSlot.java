@@ -28,7 +28,7 @@ public class TimeSlot {
     @Column(name = "start_time", nullable = false)
     private Instant startTime;
 
-    @Column(name = "emd_time", nullable = false)
+    @Column(name = "end_time", nullable = false)
     private Instant endTime;
 
     @Enumerated(EnumType.STRING)

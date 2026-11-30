@@ -31,7 +31,10 @@ public class Room {
 
     @Enumerated(EnumType.STRING) //сохраняет в колонку строку ("PS5")
     @Column(nullable = false)
-    private EquipmentType equipmentType;
+    private EquipmentType equipment;
+
+    @Column(nullable = false)
+    private Integer capacity;
 
     @Column(name = "hourly_rate", nullable = false, precision = 10, scale = 2)
     // precision - for BigDecimal sets max quantity numbers
